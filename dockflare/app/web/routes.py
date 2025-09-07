@@ -1366,7 +1366,7 @@ def _parse_and_build_policy_from_form(email_str, ip_ranges_str=None, countries_l
             allow_include_rules.append({"ip": {"ip": ip}})
 
     if allow_include_rules:
-        policies.append({"name": "Allow defined users and IPs", "decision": "allow", "include": allow_include_rules})
+        policies.append({"name": "Allow defined users and IPs", "decision": "bypass", "include": allow_include_rules})
 
 
     if countries_list:
